@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Agradecer à Deus"
+    },
+    {
+      "id": "2",
+      "title": "Tomar café"
+    },
+    {
+      "id": "3",
+      "title": "Escovar o dente"
+    },
+    {
+      "id": "4",
+      "title": "Trocar de roupa"
+    },
+    {
+      "id": "5",
+      "title": "Levar o cachorro pra passear"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
